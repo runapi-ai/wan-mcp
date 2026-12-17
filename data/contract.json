@@ -47,14 +47,9 @@
           "output_resolution": {
             "type": "string",
             "enum": [
-              "480p",
-              "580p",
               "720p"
             ],
-            "default": "480p"
-          },
-          "enable_safety_checker": {
-            "type": "boolean"
+            "default": "720p"
           }
         },
         "wan-2.2-animate-replace": {
@@ -80,9 +75,6 @@
               "720p"
             ],
             "default": "480p"
-          },
-          "enable_safety_checker": {
-            "type": "boolean"
           }
         }
       }
@@ -147,9 +139,6 @@
           "seed": {
             "type": "integer"
           },
-          "enable_safety_checker": {
-            "type": "boolean"
-          },
           "audio": {
             "type": "boolean"
           },
@@ -202,9 +191,6 @@
           },
           "seed": {
             "type": "integer"
-          },
-          "enable_safety_checker": {
-            "type": "boolean"
           },
           "audio": {
             "type": "boolean",
@@ -269,10 +255,6 @@
           },
           "seed": {
             "type": "integer"
-          },
-          "enable_safety_checker": {
-            "type": "boolean",
-            "description": "Enable the safety checker."
           },
           "audio": {
             "type": "boolean"
@@ -341,9 +323,6 @@
           "acceleration": {
             "type": "string"
           },
-          "enable_safety_checker": {
-            "type": "boolean"
-          },
           "watermark": {
             "type": "boolean"
           },
@@ -385,11 +364,11 @@
           },
           "duration_seconds": {
             "type": "integer",
-            "required": true,
             "enum": [
               5,
               10
-            ]
+            ],
+            "required": true
           },
           "output_resolution": {
             "type": "string",
@@ -413,9 +392,6 @@
           },
           "acceleration": {
             "type": "string"
-          },
-          "enable_safety_checker": {
-            "type": "boolean"
           },
           "watermark": {
             "type": "boolean"
@@ -486,9 +462,6 @@
           "acceleration": {
             "type": "string"
           },
-          "enable_safety_checker": {
-            "type": "boolean"
-          },
           "watermark": {
             "type": "boolean"
           },
@@ -552,9 +525,6 @@
           },
           "acceleration": {
             "type": "string"
-          },
-          "enable_safety_checker": {
-            "type": "boolean"
           },
           "watermark": {
             "type": "boolean"
@@ -621,9 +591,6 @@
           },
           "acceleration": {
             "type": "string"
-          },
-          "enable_safety_checker": {
-            "type": "boolean"
           },
           "watermark": {
             "type": "boolean"
@@ -702,9 +669,6 @@
           },
           "shift": {
             "type": "number"
-          },
-          "enable_safety_checker": {
-            "type": "boolean"
           }
         }
       }
@@ -763,9 +727,6 @@
           "seed": {
             "type": "integer"
           },
-          "enable_safety_checker": {
-            "type": "boolean"
-          },
           "source_image_urls": {
             "type": "array"
           },
@@ -821,9 +782,6 @@
           },
           "seed": {
             "type": "integer"
-          },
-          "enable_safety_checker": {
-            "type": "boolean"
           },
           "source_image_urls": {
             "type": "array"
@@ -901,9 +859,6 @@
           "acceleration": {
             "type": "string"
           },
-          "enable_safety_checker": {
-            "type": "boolean"
-          },
           "watermark": {
             "type": "boolean"
           },
@@ -969,9 +924,6 @@
           "acceleration": {
             "type": "string"
           },
-          "enable_safety_checker": {
-            "type": "boolean"
-          },
           "watermark": {
             "type": "boolean"
           },
@@ -1029,9 +981,6 @@
           },
           "acceleration": {
             "type": "string"
-          },
-          "enable_safety_checker": {
-            "type": "boolean"
           },
           "watermark": {
             "type": "boolean"
@@ -1105,9 +1054,6 @@
           "acceleration": {
             "type": "string"
           },
-          "enable_safety_checker": {
-            "type": "boolean"
-          },
           "watermark": {
             "type": "boolean"
           },
@@ -1168,9 +1114,6 @@
           },
           "acceleration": {
             "type": "string"
-          },
-          "enable_safety_checker": {
-            "type": "boolean"
           },
           "watermark": {
             "type": "boolean"

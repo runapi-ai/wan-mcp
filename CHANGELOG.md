@@ -1,5 +1,14 @@
 # Changelog
 
+## [v0.3.0](https://github.com/runapi-ai/wan-mcp/releases/tag/v0.3.0) - 2026-12-17
+
+### Removed
+- Remove 480p and 580p from Wan Animate Move resolution choices and default to 720p.
+  Migration: Use 720p or omit output_resolution for Move. Replace continues to support 480p, 580p, and 720p.
+- Remove the retired enable_safety_checker option from the embedded MCP contract.
+  Migration: Omit enable_safety_checker from requests; the API silently ignores it for existing callers.
+
+
 ## [v0.2.3](https://github.com/runapi-ai/wan-mcp/releases/tag/v0.2.3) - 2026-11-30
 
 ### Changed
